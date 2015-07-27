@@ -4,7 +4,7 @@ Compiling with MinGW/MSYS2
 ```shell
 ~/head/julia master$ cat Make.user
 override CMAKE=/C/Program\ Files\ \(x86\)/CMake/bin/cmake.exe
-override LLDB_VER=master
+override LLDB_VER=3.6.0
 override LLVM_VER=3.6.0
 override LLVM_ASSERTIONS=1
 override BUILD_LLVM_CLANG=1
