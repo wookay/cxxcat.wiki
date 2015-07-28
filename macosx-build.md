@@ -1,0 +1,3 @@
+```shell
+make OPENBLAS_TARGET_ARCH=NEHALEM
+```
